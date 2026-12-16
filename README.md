@@ -2,9 +2,9 @@
 
 I’m a software developer in Bangladesh pursuing an MSc in Computer Science and Engineering at BRAC University. I build tools that run on your own machine and study how well computer vision models handle imperfect photos.
 
-**[Try DataLens](https://datalens-opal.vercel.app)** · [Source code](https://github.com/ohi07/DataLens) · [All repositories](https://github.com/ohi07?tab=repositories)
+**[Portfolio](https://ohi07.github.io/)** · [Download CV](https://ohi07.github.io/Abdur-Rahman-Ohi-CV.pdf) · [Try DataLens](https://datalens-opal.vercel.app) · [All repositories](https://github.com/ohi07?tab=repositories)
 
-I built DataLens to explore CSV and Excel files without uploading them to a server. Try **Remove duplicates** and **Hide incomplete** on the sample sales data from Bangladesh. The 10 rows drop to 8, revealing one duplicate and one missing sales figure.
+I built [DataLens](https://github.com/ohi07/DataLens) to explore CSV and Excel files without uploading them to a server. Try **Remove duplicates** and **Hide incomplete** on the sample sales data from Bangladesh. The 10 rows drop to 8, revealing one duplicate and one missing sales figure.
 
 ## What happens when a product photo is blurry?
 
