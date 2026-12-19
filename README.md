@@ -24,7 +24,7 @@ In [our MSc retail study](https://github.com/ohi07/CSE791-Retail-Robustness), we
 | [ResearchVault](https://github.com/ohi07/ResearchVault) | A local search tool that links results to the supporting page in a PDF. |
 | [LaTeXuno](https://github.com/ohi07/LaTeXuno) | A local LaTeX editor with drag-and-drop figures and compiled PDF previews. |
 | [GoGig](https://github.com/ohi07/GoGig) | A freelance marketplace with bidding, live messaging, test checkout and delivery approval. |
-| [VAY Monitor](https://github.com/ohi07/VAY-Monitor) | A local dashboard for tracking CPU, memory and GPU use over time. |
+| [VAY Monitor](https://github.com/vaytechlounge/VAY-Monitor) | A local dashboard for tracking CPU, memory and GPU use over time. |
 
 I work mainly with **Python, PyTorch, Django, FastAPI, React and SQL**. My other projects include [music generation](https://github.com/ohi07/UNN-for-Multi-Genre-Music-Generation), [video processing](https://github.com/ohi07/LocalStreamClipper) and [3D graphics](https://github.com/ohi07/Shooting-Arena-2.0).
 
