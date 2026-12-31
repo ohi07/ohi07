@@ -14,9 +14,17 @@ We ran this experiment with one random seed. In this setting, neither update str
 
 In [our MSc retail study](https://github.com/ohi07/CSE791-Retail-Robustness), we’re testing whether targeted training helps a model recognize products in blurry, dim or partially obscured photos.
 
+## My work at [VAY Tech & Lounge](https://vaytechlounge.github.io/)
+
+I founded [VAY Tech & Lounge](https://github.com/vaytechlounge) and maintain [VAY Engine](https://github.com/vaytechlounge/VAY-Engine), a Rust editor for 2D games. I’m working on a separate 3D preview. One test I care about is whether you can move one copy of a mesh, undo the edit and leave the other copy untouched.
+
+[Rashed](https://github.com/vaytechlounge/VAY-Engine/pull/9) built that two-instance test scene and [@Devesh-Yadav10](https://github.com/vaytechlounge/VAY-Engine/pull/8) improved the launcher. For [VAY Compute](https://github.com/vaytechlounge/VAY-Compute), I added job cancellation and a terminal monitor. [@pfrog2255](https://github.com/vaytechlounge/VAY-Compute/pull/2) documented how to run two workers on Linux.
+
+Next, I want to test whether 3D edits survive a save and reload, and give Compute workers individual credentials. [Project plans](https://vaytechlounge.github.io/#roadmap) · [Contributors and technical guidance](https://vaytechlounge.github.io/#contributors)
+
 ## Selected projects
 
-| Project | What I built |
+| Project | What it does |
 | --- | --- |
 | [DataLens](https://github.com/ohi07/DataLens) · [Live demo](https://datalens-opal.vercel.app/) | A browser tool for exploring CSV and Excel files without sending them to a server. |
 | [RetailVision](https://github.com/ohi07/RetailVision) | A checkout prototype that matches photographed products to a catalog and flags uncertain matches for review. |
