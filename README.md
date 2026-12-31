@@ -1,23 +1,63 @@
 # Abdur Rahman Ohi
 
-**Software Developer & Machine Learning Researcher** · Dhaka, Bangladesh
+**Software developer and MSc student in Computer Science and Engineering at BRAC University**
 
-I build web applications and research tools with **Python, FastAPI, React and PostgreSQL**. I’m pursuing an MSc in Computer Science and Engineering at BRAC University, where I study computer vision with PyTorch.
+I build web applications with Python, FastAPI, React and PostgreSQL. My research uses PyTorch to study what image classifiers get wrong and how reliably they estimate their own accuracy.
 
-[Portfolio](https://ohi07.github.io/) · [Download CV](https://ohi07.github.io/Abdur-Rahman-Ohi-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/abdur-rahman-ohi) · [Email](mailto:arohi.raj6203@gmail.com)
+[Portfolio](https://ohi07.github.io/) · [CV](https://ohi07.github.io/Abdur-Rahman-Ohi-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/abdur-rahman-ohi) · [Email](mailto:arohi.raj6203@gmail.com)
 
-## Selected work
+## Selected software
 
-- **[LaTeXuno](https://github.com/ohi07/LaTeXuno)** — I maintain a local LaTeX editor with citation management, PDF previews and checks for missing characters.
-- **[BanglaLens](https://github.com/ohi07/BanglaLens)** — I built an offline OCR tool that extracts tables and searchable text from Bengali and English scans.
-- **[SimuCity](https://simucity.vercel.app/)** — I compared five traffic signal strategies in Dhaka and built an interactive map for testing road closures.
+**[LaTeXuno](https://github.com/ohi07/LaTeXuno)**
 
-## Founder of [VAY Tech & Lounge](https://vaytechlounge.github.io/)
+I maintain a local editor for writing papers, managing BibTeX references and previewing PDFs. The editor can flag missing characters even when compilation succeeds.
 
-I maintain [VAY Engine](https://github.com/vaytechlounge/VAY-Engine), a Rust game editor, and built job monitoring and cancellation for [VAY Compute](https://github.com/vaytechlounge/VAY-Compute), a distributed task scheduler.
+**[BanglaLens](https://github.com/ohi07/BanglaLens)**
 
-## Computer vision research
+I built an offline reader for Bengali and English scans. It extracts tables and can find both 425 and ৪২৫ while preserving the original text.
 
-- **[Retail product recognition](https://ohi07.github.io/research/retail/)** — In my independent study, targeted augmentation improved accuracy under severe blur by **8.02 percentage points** over generic augmentation across three runs.
-- **[Knowledge distillation](https://ohi07.github.io/research/crad-kd/)** — In a joint study, I evaluated how closely model confidence matched accuracy across four CIFAR settings.
-- **[Undergraduate thesis](https://ohi07.github.io/research/umctta/)** — I co-authored a study on how vision models adapt to changing image conditions using CLIP and DINOv2.
+**[SimuCity](https://github.com/ohi07/SimuCity)**
+
+I compared five traffic signal strategies across 15 simulations in Dhaka. I also built a [street closure map](https://simucity.vercel.app/) that lets users close roads and trace alternative routes.
+
+## MSc course research
+
+I have worked on three course studies at BRAC University. I plan to begin my MSc thesis soon.
+
+**[CSE752 · Knowledge distillation](https://ohi07.github.io/research/crad-kd/)**
+
+I compared how well smaller vision models learned from a larger model. In our study with one random seed, CRAD-KD reduced calibration error across four settings. Standard distillation achieved higher accuracy on both imbalanced datasets.
+
+**[CSE791 · Retail product recognition](https://ohi07.github.io/research/retail/)**
+
+I independently evaluated three training policies on 54 test images across three seeds. Under severe blur, targeted augmentation improved accuracy by **8.02 percentage points** over generic augmentation. Basic training performed best on clear photos.
+
+**[CSE772 · PrivacyLens](https://github.com/ohi07/PrivacyLens)**
+
+I helped compare 54 Google Play disclosures with five apps’ privacy policies. We found 39 matching descriptions, seven ambiguous entries and eight without a specific explanation. We assessed the documents only.
+
+## Undergraduate research
+
+**[BSc thesis · Continual adaptation of vision models](https://ohi07.github.io/research/umctta/)**
+
+I coauthored a study combining CLIP and DINOv2. When two image distortions occurred together, the frozen model reached 81.74% accuracy. Updating at a fixed rate reduced accuracy to 40.60%. Learning a rate for each layer recovered accuracy to 81.73% in the same experiment.
+
+**[CSE425 · Music generation](https://github.com/ohi07/UNN-for-Multi-Genre-Music-Generation)**
+
+I explored how neural networks learn musical patterns from MIDI sequences. The project compared LSTM and variational autoencoders with a Transformer decoder and used human ratings to guide further training.
+
+## Other research and experiments
+
+**[Obesity analysis](https://github.com/ohi07/Obesity-Analysis)** · I explored correlations between lifestyle variables and obesity categories and used a Random Forest classifier to rank features.
+
+**[ModelForge](https://github.com/ohi07/ModelForge)** · I measured how model compression affects accuracy and speed. The smaller ONNX model used 66% less space but ran more slowly in one CPU benchmark.
+
+**[Hyper-Kvasir](https://ohi07.github.io/#endoscopy)** · I’m comparing masked reconstruction and contrastive learning on endoscopy images, separately and together.
+
+## Game development and systems
+
+[Shooting Arena](https://github.com/ohi07/Shooting-Arena) was my first Python game. I worked with PyOpenGL and GLUT on movement, collisions and computer opponents. In [Shooting Arena 2.0](https://github.com/ohi07/Shooting-Arena-2.0), I refined enemy movement, controls and camera behavior.
+
+I also built a [SQL engine in Rust](https://github.com/ohi07/QueryForgeDB) and a [code analysis tool](https://github.com/ohi07/CodeAtlas) that traces dependencies from a changed file to its callers and tests.
+
+[All projects](https://ohi07.github.io/#projects) · [Technical notes](https://ohi07.github.io/#writing)
